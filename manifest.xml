@@ -5,10 +5,10 @@
   xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="TaskPaneApp">
   <Id>2df4d5f6-8c20-482a-aee6-4edb36a50a5a</Id>
   <Version>1.0.0.0</Version>
-  <ProviderName>MdocHelper</ProviderName>
+  <ProviderName>mdoc-helper-js</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
-  <DisplayName DefaultValue="MdocHelper Hello World"/>
-  <Description DefaultValue="Hello world add-in for Excel and Word built with Office.js."/>
+  <DisplayName DefaultValue="mdoc-helper-js"/>
+  <Description DefaultValue="mdoc-helper-js: forms-helper for Excel tables and helpers for Word, built with Office.js."/>
   <IconUrl DefaultValue="https://vhrebinnyi.github.io/mdoc-helper-js/assets/icon-32.png"/>
   <HighResolutionIconUrl DefaultValue="https://vhrebinnyi.github.io/mdoc-helper-js/assets/icon-64.png"/>
   <SupportUrl DefaultValue="https://vhrebinnyi.github.io/mdoc-helper-js/taskpane.html"/>
@@ -111,13 +111,13 @@
         <bt:Url id="Taskpane.Url" DefaultValue="https://vhrebinnyi.github.io/mdoc-helper-js/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
-        <bt:String id="GetStarted.Title" DefaultValue="Hello World add-in is ready"/>
-        <bt:String id="HelloGroup.Label" DefaultValue="Hello World"/>
-        <bt:String id="TaskpaneButton.Label" DefaultValue="Hello World"/>
+        <bt:String id="GetStarted.Title" DefaultValue="mdoc-helper-js is ready"/>
+        <bt:String id="HelloGroup.Label" DefaultValue="mdoc-helper-js"/>
+        <bt:String id="TaskpaneButton.Label" DefaultValue="mdoc-helper-js"/>
       </bt:ShortStrings>
       <bt:LongStrings>
-        <bt:String id="GetStarted.Description" DefaultValue="Go to the Home tab and click the 'Hello World' button."/>
-        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Open the Hello World task pane"/>
+        <bt:String id="GetStarted.Description" DefaultValue="Go to the Home tab and click the 'mdoc-helper-js' button."/>
+        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Open the mdoc-helper-js task pane"/>
       </bt:LongStrings>
     </Resources>
   </VersionOverrides>
